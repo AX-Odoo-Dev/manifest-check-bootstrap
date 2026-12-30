@@ -1,0 +1,9 @@
+{
+  "odoo_series": "20.0",
+  "author": "",
+  "website": "",
+  "license": "",
+  "require_summary": true,
+  "require_changelog": false,
+  "check_branch_name": true
+}
